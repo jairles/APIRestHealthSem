@@ -1,0 +1,40 @@
+{
+  "document": {
+    "reportType": "INFORME_ALTA",
+    "reportDateTime": "2025-03-19T11:45:00+01:00",
+    "responsibleProfessionalId": "COL-SINT-2013",
+    "responsibleProfessionalName": "Dr. Jordi Camps Roca",
+    "responsibleService": "Urgencias"
+  },
+  "issuingInstitution": {
+    "ciasCode": "CIAS-SINT-B",
+    "centerName": "Hospital Sintético B",
+    "address": {
+      "roadType": "Avinguda",
+      "roadName": "de la Ciència",
+      "buildingNumber": "25",
+      "postalCode": "08002",
+      "municipality": "Barcelona",
+      "province": "Barcelona",
+      "country": "ES"
+    },
+    "phone": "+34930000002",
+    "email": "informes@hospital-sintetico-b.example"
+  },
+  "patient": {
+    "firstName": "Miquel",
+    "firstSurname": "Ferrer",
+    "secondSurname": "Solà",
+    "birthDate": "1985-03",
+    "sexCode": "M",
+    "documentType": "DNI",
+    "documentNumber": "00000006Y"
+  },
+  "careProcess": {
+    "dischargeReason": "Dolor lumbar controlado y deambulación conservada.",
+    "admissionReason": "Dolor lumbar agudo tras esfuerzo físico.",
+    "admissionType": "URGENTE",
+    "primaryDiagnosisDescription": "Dolor lumbar mecánico",
+    "primaryDiagnosisCode": "M54.5"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "document": {
+    "reportType": "INFORME_ALTA",
+    "reportDateTime": "2025-03-27T12:05:00+01:00",
+    "responsibleProfessionalId": "COL-SINT-3017",
+    "responsibleProfessionalName": "Dr. Peter L. Hartman",
+    "responsibleService": "Internal Medicine"
+  },
+  "issuingInstitution": {
+    "ciasCode": "CIAS-SINT-C",
+    "centerName": "Hospital Sintético C",
+    "address": {
+      "roadType": "Avenida",
+      "roadName": "del Mediterráneo",
+      "buildingNumber": "300",
+      "postalCode": "29001",
+      "municipality": "Málaga",
+      "province": "Málaga",
+      "country": "ES"
+    },
+    "phone": "+34950000003",
+    "email": "informes@hospital-sintetico-c.example"
+  },
+  "patient": {
+    "firstName": "Robert",
+    "firstSurname": "Ellison",
+    "secondSurname": "Marsh",
+    "birthDate": "1978-02-19",
+    "sexCode": "M",
+    "documentType": "PASAPORTE",
+    "documentNumber": "SYN-P-000047",
+    "autonomicId": "AUT-SINT-3017",
+    "address": {
+      "roadType": "Calle",
+      "roadName": "del Puerto",
+      "buildingNumber": "5",
+      "postalCode": "29001",
+      "municipality": "Málaga",
+      "province": "Málaga",
+      "country": "ES"
+    },
+    "phone": "+34600000013",
+    "email": "robert.marsh@example.test"
+  },
+  "careProcess": {
+    "dischargeReason": "Afebrile, improved dyspnea and oral intake tolerated.",
+    "admissionReason": "Fever, dyspnea and productive cough for 4 days.",
+    "admissionType": "HOSPITALIZATION",
+    "physicalExaminationSummary": "BP 124/76 mmHg, HR 88 bpm, RR 20 rpm, T 37.5 °C, SpO2 94 % on room air. Crackles at the right lung base.",
+    "laboratoryResultsSummary": "White cell count 12,400/µL, CRP 64 mg/L, creatinine 1.0 mg/dL.",
+    "imagingResultsSummary": "Chest X-ray: right lower lobe consolidation.",
+    "otherTestsSummary": "ECG sinus rhythm without acute changes.",
+    "clinicalEvolution": "Admitted with community-acquired pneumonia. Treated with ceftriaxone and azithromycin for 3 days, then oral amoxicillin/clavulanate. Clinical improvement. Discharged on day 5.",
+    "primaryDiagnosisDescription": "Community-acquired pneumonia",
+    "primaryDiagnosisCode": "HOSP-C-DX-042",
+    "procedures": [
+      {
+        "description": "Chest X-ray",
+        "code": "HOSP-C-PROC-007"
+      }
+    ],
+    "dischargeTreatment": "Amoxicillin/clavulanic acid 875/125 mg tablets every 12 hours for 5 days. Paracetamol 1 g every 8 hours if needed.",
+    "generalRecommendations": "Complete antibiotic course, maintain hydration and avoid smoking. Seek urgent care if fever persists, worsening dyspnea or chest pain.",
+    "dischargeMedications": [
+      "Amoxicillin/clavulanic acid 875/125 mg tablets, 1 tablet every 12 hours for 5 days",
+      "Paracetamol 1 g tablets, 1 tablet every 8 hours if needed"
+    ],
+    "allergies": [
+      {
+        "description": "Shellfish allergy: urticaria",
+        "code": "HOSP-C-ALG-003"
+      }
+    ],
+    "followUpRecommendations": "Review with primary care physician in 7 days; repeat chest X-ray in 6 weeks."
+  }
+}

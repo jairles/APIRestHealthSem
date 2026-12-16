@@ -1,0 +1,13 @@
+target/
+.git/
+.gitignore
+.idea/
+*.iml
+.vscode/
+README.md
+*.http
+doc/
+nosube/
+*.docx
+*.zip
+.github/

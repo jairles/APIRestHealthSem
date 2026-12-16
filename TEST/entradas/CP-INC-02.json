@@ -1,0 +1,27 @@
+{
+  "document": {
+    "reportType": "INFORME_ALTA",
+    "reportDateTime": "2025-05-12T09:00:00+02:00",
+    "responsibleProfessionalId": "COL-SINT-1010",
+    "responsibleProfessionalName": "Dra. Paula Gil Rivas",
+    "responsibleService": "Medicina Interna"
+  },
+  "issuingInstitution": {
+    "ciasCode": "CIAS-SINT-A",
+    "centerName": "Hospital Sintético A"
+  },
+  "patient": {
+    "firstName": "Sofía",
+    "firstSurname": "Márquez",
+    "birthDate": "1978-11-03",
+    "sexCode": "F",
+    "documentType": "DNI",
+    "documentNumber": "00000005M"
+  },
+  "careProcess": {
+    "dischargeReason": "Estabilidad clínica y tolerancia oral adecuada.",
+    "admissionReason": "Síndrome febril sin focalidad.",
+    "admissionType": "INGRESO",
+    "primaryDiagnosisDescription": "Síndrome febril autolimitado"
+  }
+}

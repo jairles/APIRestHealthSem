@@ -1,0 +1,60 @@
+spring:
+  application:
+    name: healthsem-api
+  threads:
+    virtual:
+      enabled: true
+  mvc:
+    problemdetails:
+      enabled: true
+
+server:
+  port: 8082
+  shutdown: graceful
+  error:
+    include-message: never
+    include-stacktrace: never
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      probes:
+        enabled: true
+  info:
+    env:
+      enabled: true
+
+info:
+  app:
+    name: ${spring.application.name}
+    description: API REST para el intercambio de informes de alta hospitalaria
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operations-sorter: method
+    tags-sorter: alpha
+
+app:
+  api:
+    version: 1.0.0
+  cors:
+    # Lista separada por comas. Vacio = no se permite ningun origen cruzado.
+    allowed-origins: ""
+  fhir:
+    # Servidor FHIR al que se envian los Bundles del perfil fhir.
+    server-url: http://localhost:8081/fhir
+    connect-timeout: 5s
+    read-timeout: 30s
+
+logging:
+  level:
+    com.health.healthsem: INFO
+    # El Bundle FHIR completo se registra en DEBUG al guardar un informe.
+    com.health.healthsem.discharge.fhir: DEBUG

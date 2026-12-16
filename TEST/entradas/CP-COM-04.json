@@ -1,0 +1,80 @@
+{
+  "document": {
+    "reportType": "INFORME_ALTA",
+    "reportDateTime": "2025-08-09T18:15:00+02:00",
+    "responsibleProfessionalId": "COL-SINT-3004",
+    "responsibleProfessionalName": "Dr. Samuel Ortega Ledesma",
+    "responsibleService": "Endocrinología y Nutrición"
+  },
+  "issuingInstitution": {
+    "ciasCode": "CIAS-SINT-C",
+    "centerName": "Hospital Sintético C",
+    "address": {
+      "roadType": "Avenida",
+      "roadName": "del Mediterráneo",
+      "buildingNumber": "300",
+      "postalCode": "29001",
+      "municipality": "Málaga",
+      "province": "Málaga",
+      "country": "ES"
+    },
+    "phone": "+34950000003",
+    "email": "informes@hospital-sintetico-c.example"
+  },
+  "patient": {
+    "firstName": "Diego",
+    "firstSurname": "Herrera",
+    "secondSurname": "Paz",
+    "birthDate": "1980-03-11",
+    "sexCode": "M",
+    "documentType": "PASAPORTE",
+    "documentNumber": "SINT-P-000045",
+    "autonomicId": "AUT-SINT-3004",
+    "address": {
+      "roadType": "Avenida",
+      "roadName": "de Andalucía",
+      "buildingNumber": "300",
+      "postalCode": "29001",
+      "municipality": "Málaga",
+      "province": "Málaga",
+      "country": "ES"
+    },
+    "phone": "+34600000004",
+    "email": "diego.herrera@example.test"
+  },
+  "careProcess": {
+    "dischargeReason": "Estabilidad hemodinámica y metabólica, cetoacidosis resuelta, tolerancia oral y pauta de insulina ajustada.",
+    "admissionReason": "Poliuria, polidipsia, náuseas y vómitos de 24 horas en paciente con diabetes mellitus tipo 1; glucemia capilar 480 mg/dL y cetonuria positiva.",
+    "admissionType": "URGENTE",
+    "physicalExaminationSummary": "TA 105/68 mmHg, FC 112 lpm, FR 26 rpm, T 36,9 °C, SatO2 98 %. Mucosas secas, respiración de Kussmaul leve, abdomen blando sin dolor a la palpación, sin focalidad neurológica.",
+    "laboratoryResultsSummary": "Glucemia 480 mg/dL; pH arterial 7,18; PaCO2 24 mmHg; bicarbonato 9 mmol/L; anion gap 24 mmol/L; cetonemia 4,2 mmol/L; cetonuria +++; potasio 5,1 mmol/L; sodio corregido 134 mmol/L; creatinina 1,2 mg/dL; osmolalidad calculada 296 mOsm/kg; HbA1c 9,8 %.",
+    "imagingResultsSummary": "Radiografía de tórax sin hallazgos agudos. No se realizaron otras pruebas de imagen.",
+    "otherTestsSummary": "ECG en ritmo sinusal a 112 lpm, sin alteraciones del segmento ST. Hemocultivos y urocultivo sin crecimiento a las 48 horas.",
+    "clinicalEvolution": "Ingreso en unidad de cuidados intermedios. Fluidoterapia con suero salino fisiológico 0,9 %, insulina regular en perfusión intravenosa y reposición de potasio. Resolución de la cetoacidosis en 14 horas; transición a insulina basal-bolo subcutánea y educación diabetológica. Alta al cuarto día.",
+    "primaryDiagnosisDescription": "Diabetes mellitus tipo 1 con cetoacidosis diabética",
+    "primaryDiagnosisCode": "E10.1",
+    "procedures": [
+      {
+        "description": "Fluidoterapia intravenosa y perfusión de insulina"
+      },
+      {
+        "description": "Gasometría arterial seriada"
+      }
+    ],
+    "dischargeTreatment": "Insulina glargina 24 UI subcutáneas cada 24 horas. Insulina lispro 6 UI antes de cada comida principal. Corregir con insulina lispro según pauta de rescate. Metformina 850 mg cada 12 horas si tolerancia y función renal adecuadas.",
+    "generalRecommendations": "Monitorización de glucemia capilar antes de comidas y al acostarse. Ajuste de insulina según pauta escrita. Hidratación y dieta equilibrada. Acudir a urgencias si vómitos, glucemia > 300 mg/dL persistente o cetonuria.",
+    "dischargeMedications": [
+      "Insulina glargina 100 UI/mL, 24 UI subcutáneas cada 24 horas",
+      "Insulina lispro 100 UI/mL, 6 UI subcutáneas antes de cada comida principal",
+      "Insulina lispro 100 UI/mL, pauta de rescate según glucemia capilar",
+      "Metformina 850 mg comprimidos, 1 comprimido cada 12 horas si tolerancia y función renal adecuadas"
+    ],
+    "allergies": [
+      {
+        "description": "Alergia a metoclopramida: distonía aguda",
+        "code": "ALG-SINT-004"
+      }
+    ],
+    "followUpRecommendations": "Revisión en consulta de Endocrinología en 7 días con registro de glucemias. Analítica con HbA1c y perfil lipídico en 3 meses. Contacto con enfermería educadora en 48 horas."
+  }
+}

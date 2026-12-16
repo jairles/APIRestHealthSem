@@ -1,0 +1,50 @@
+{
+  "document": {
+    "reportType": "INFORME_ALTA",
+    "reportDateTime": "2030-01-15T10:00:00+01:00",
+    "responsibleProfessionalId": "COL-SINT-1023",
+    "responsibleProfessionalName": "Dr. Pablo Aranda Gil",
+    "responsibleService": "Medicina Interna"
+  },
+  "issuingInstitution": {
+    "ciasCode": "CIAS-SINT-A",
+    "centerName": "Hospital Sintético A",
+    "address": {
+      "roadType": "Calle",
+      "roadName": "de la Salud",
+      "buildingNumber": "10",
+      "postalCode": "28001",
+      "municipality": "Madrid",
+      "province": "Madrid",
+      "country": "ES"
+    },
+    "phone": "+34910000001",
+    "email": "informes@hospital-sintetico-a.example"
+  },
+  "patient": {
+    "firstName": "Álvaro",
+    "firstSurname": "Prieto",
+    "secondSurname": "Luna",
+    "birthDate": "1980-05-05",
+    "sexCode": "M",
+    "documentType": "DNI",
+    "documentNumber": "00000016Q",
+    "address": {
+      "roadType": "Calle",
+      "roadName": "del Sol",
+      "buildingNumber": "2",
+      "postalCode": "28009",
+      "municipality": "Madrid",
+      "province": "Madrid",
+      "country": "ES"
+    },
+    "phone": "+34600000018",
+    "email": "alvaro.prieto@example.test"
+  },
+  "careProcess": {
+    "dischargeReason": "Estabilidad clínica.",
+    "admissionReason": "Cuadro febril agudo.",
+    "admissionType": "URGENTE",
+    "primaryDiagnosisDescription": "Síndrome febril agudo"
+  }
+}

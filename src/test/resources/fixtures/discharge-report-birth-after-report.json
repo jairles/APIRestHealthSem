@@ -1,0 +1,27 @@
+{
+  "document": {
+    "reportType": "INFORME_ALTA",
+    "reportDateTime": "2024-06-12T10:30:00+02:00",
+    "responsibleProfessionalId": "PROF-001",
+    "responsibleProfessionalName": "Dra. Elena Martin Ruiz",
+    "responsibleService": "Cardiologia"
+  },
+  "issuingInstitution": {
+    "ciasCode": "CIAS-28001",
+    "centerName": "Hospital Universitario de Ejemplo"
+  },
+  "patient": {
+    "firstName": "Ana",
+    "firstSurname": "Garcia",
+    "birthDate": "2024-06-13",
+    "sexCode": "F",
+    "documentType": "DNI",
+    "documentNumber": "00000000T"
+  },
+  "careProcess": {
+    "dischargeReason": "Mejoria clinica",
+    "admissionReason": "Dolor toracico",
+    "admissionType": "URGENTE",
+    "primaryDiagnosisDescription": "Angina estable"
+  }
+}

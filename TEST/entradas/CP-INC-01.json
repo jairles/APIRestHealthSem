@@ -1,0 +1,51 @@
+{
+  "document": {
+    "reportType": "INFORME_ALTA",
+    "reportDateTime": "2025-06-18T10:00:00+02:00",
+    "responsibleProfessionalId": "COL-SINT-1011",
+    "responsibleProfessionalName": "Dra. Marta Ibáñez Soler"
+  },
+  "issuingInstitution": {
+    "ciasCode": "CIAS-SINT-A",
+    "centerName": "Hospital Sintético A",
+    "address": {
+      "roadType": "Calle",
+      "roadName": "de la Salud",
+      "buildingNumber": "10",
+      "postalCode": "28001",
+      "municipality": "Madrid",
+      "province": "Madrid",
+      "country": "ES"
+    },
+    "phone": "+34910000001",
+    "email": "informes@hospital-sintetico-a.example"
+  },
+  "patient": {
+    "firstName": "Tomás",
+    "firstSurname": "Vega",
+    "secondSurname": "Ruiz",
+    "birthDate": "1971-05-20",
+    "documentType": "DNI",
+    "documentNumber": "00000004G",
+    "address": {
+      "roadType": "Calle",
+      "roadName": "de la Estación",
+      "buildingNumber": "5",
+      "postalCode": "28007",
+      "municipality": "Madrid",
+      "province": "Madrid",
+      "country": "ES"
+    },
+    "phone": "+34600000006",
+    "email": "tomas.vega@example.test"
+  },
+  "careProcess": {
+    "dischargeReason": "Estabilidad clínica y tolerancia oral adecuada.",
+    "admissionReason": "Dolor abdominal inespecífico de 24 horas de evolución.",
+    "admissionType": "URGENTE",
+    "physicalExaminationSummary": "Abdomen blando y depresible, sin signos de irritación peritoneal.",
+    "laboratoryResultsSummary": "Hemograma y bioquímica dentro de rangos normales.",
+    "dischargeTreatment": "Paracetamol 1 g cada 8 horas si dolor.",
+    "generalRecommendations": "Dieta blanda e hidratación. Acudir a urgencias si empeoramiento del dolor o fiebre."
+  }
+}

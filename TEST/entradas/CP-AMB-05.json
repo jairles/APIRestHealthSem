@@ -1,0 +1,73 @@
+{
+  "document": {
+    "reportType": "INFORME_ALTA",
+    "reportDateTime": "2025-08-19T09:30:00+02:00",
+    "responsibleProfessionalId": "COL-SINT-2024",
+    "responsibleProfessionalName": "Dra. M.ª José Peña Núñez",
+    "responsibleService": "Medicina Interna"
+  },
+  "issuingInstitution": {
+    "ciasCode": "CIAS-SINT-B",
+    "centerName": "Hospital Sintético B",
+    "address": {
+      "roadType": "Avinguda",
+      "roadName": "de la Ciència",
+      "buildingNumber": "25",
+      "postalCode": "08002",
+      "municipality": "Barcelona",
+      "province": "Barcelona",
+      "country": "ES"
+    },
+    "phone": "+34930000002",
+    "email": "informes@hospital-sintetico-b.example"
+  },
+  "patient": {
+    "firstName": "Raquel",
+    "firstSurname": "Sáez",
+    "secondSurname": "Pons",
+    "birthDate": "1970-02-02",
+    "sexCode": "F",
+    "documentType": "DNI",
+    "documentNumber": "00000015S",
+    "address": {
+      "roadType": "Carrer",
+      "roadName": "del Pi",
+      "buildingNumber": "6",
+      "postalCode": "08001",
+      "municipality": "Barcelona",
+      "province": "Barcelona",
+      "country": "ES"
+    },
+    "phone": "+34600000017",
+    "email": "raquel.saez@example.test"
+  },
+  "careProcess": {
+    "dischargeReason": "Mejoría clínica; observación con caracteres especiales: áéíóú ñ ¿¡ < > & \" ' 😊",
+    "admissionReason": "Dolor abdominal difuso y fiebre; texto con <script>alert('xss')</script> & \"comillas\" y símbolo € / 😊",
+    "admissionType": "URGENTE",
+    "physicalExaminationSummary": "Abdomen doloroso de forma difusa; sin signos de peritonismo. TA 110/70 mmHg.",
+    "laboratoryResultsSummary": "Leucocitos 16.300/µL, PCR 120 mg/L; <b>hallazgo</b> & &amp; literal.",
+    "imagingResultsSummary": "TC abdominal: apendicitis aguda no complicada.",
+    "clinicalEvolution": "Ingreso para cirugía. Apendicectomía laparoscópica. Evolución favorable. Alta al segundo día. Comentario: paciente refiere \"mejor\" & sin dolor.",
+    "primaryDiagnosisDescription": "Apendicitis aguda no complicada <confirmada por TC> & anatomía patológica",
+    "primaryDiagnosisCode": "Z99.999",
+    "procedures": [
+      {
+        "description": "Apendicectomía laparoscópica & lavado",
+        "code": "XX-??"
+      }
+    ],
+    "dischargeTreatment": "Paracetamol 1 g cada 8 horas si dolor; control de herida.",
+    "generalRecommendations": "Vigilar signos de infección: fiebre > 38 °C, enrojecimiento o supuración; evitar esfuerzos.",
+    "dischargeMedications": [
+      "Paracetamol 1 g comprimidos, 1 comprimido cada 8 horas si dolor"
+    ],
+    "allergies": [
+      {
+        "description": "Alergia a látex: dermatitis de contacto",
+        "code": "ALG-NO-EXISTE"
+      }
+    ],
+    "followUpRecommendations": "Revisión en consulta de Cirugía en 7 días. <seguimiento> & control."
+  }
+}

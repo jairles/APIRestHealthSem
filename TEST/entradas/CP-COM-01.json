@@ -1,0 +1,79 @@
+{
+  "document": {
+    "reportType": "INFORME_ALTA",
+    "reportDateTime": "2025-11-04T11:20:00+01:00",
+    "responsibleProfessionalId": "COL-SINT-1001",
+    "responsibleProfessionalName": "Dra. Irene Salas Moreno",
+    "responsibleService": "Neumología"
+  },
+  "issuingInstitution": {
+    "ciasCode": "CIAS-SINT-A",
+    "centerName": "Hospital Sintético A",
+    "address": {
+      "roadType": "Calle",
+      "roadName": "de la Salud",
+      "buildingNumber": "10",
+      "postalCode": "28001",
+      "municipality": "Madrid",
+      "province": "Madrid",
+      "country": "ES"
+    },
+    "phone": "+34910000001",
+    "email": "informes@hospital-sintetico-a.example"
+  },
+  "patient": {
+    "firstName": "Lucía",
+    "firstSurname": "Fuentes",
+    "secondSurname": "Aranda",
+    "birthDate": "1954-02-18",
+    "sexCode": "F",
+    "documentType": "DNI",
+    "documentNumber": "00000000T",
+    "autonomicId": "AUT-SINT-1001",
+    "address": {
+      "roadType": "Calle",
+      "roadName": "de los Olmos",
+      "buildingNumber": "14",
+      "postalCode": "28003",
+      "municipality": "Madrid",
+      "province": "Madrid",
+      "country": "ES"
+    },
+    "phone": "+34600000001",
+    "email": "lucia.fuentes@example.test"
+  },
+  "careProcess": {
+    "dischargeReason": "Mejoría clínica con estabilidad respiratoria, tolerancia oral y resolución parcial de la fiebre.",
+    "admissionReason": "Disnea progresiva de 48 horas, fiebre de hasta 38,9 °C y tos productiva con expectoración verdosa.",
+    "admissionType": "URGENTE",
+    "physicalExaminationSummary": "Consciente y orientada. TA 128/76 mmHg, FC 96 lpm, FR 22 rpm, T 38,2 °C, SatO2 92 % con FiO2 0,21. Auscultación pulmonar con crepitantes en base derecha. Sin edemas periféricos ni signos de insuficiencia cardíaca.",
+    "laboratoryResultsSummary": "Leucocitos 15.200/µL con neutrofilia 86 %; PCR 85 mg/L; procalcitonina 0,8 ng/mL; creatinina 1,1 mg/dL; urea 38 mg/dL; sodio 136 mmol/L; potasio 4,1 mmol/L. Gasometría arterial: pH 7,44, PaO2 62 mmHg, PaCO2 34 mmHg, bicarbonato 23 mmol/L.",
+    "imagingResultsSummary": "Radiografía de tórax: condensación alveolar con broncograma aéreo en lóbulo inferior derecho. TC torácica sin derrame pleural significativo.",
+    "otherTestsSummary": "ECG en ritmo sinusal a 95 lpm sin alteraciones agudas. Hemocultivos extraídos al ingreso.",
+    "clinicalEvolution": "Ingreso en Neumología. Se inició antibioterapia empírica con levofloxacino y soporte con oxigenoterapia de bajo flujo. Mejoría progresiva de la disnea y del intercambio gaseoso; afebril desde el segundo día. Alta al quinto día con SatO2 95 % respirando aire ambiente.",
+    "primaryDiagnosisDescription": "Neumonía adquirida en la comunidad, no especificada",
+    "primaryDiagnosisCode": "J18.9",
+    "procedures": [
+      {
+        "description": "Radiografía de tórax al ingreso y de control"
+      },
+      {
+        "description": "Punción arterial para gasometría"
+      }
+    ],
+    "dischargeTreatment": "Levofloxacino 500 mg comprimidos, 1 comprimido cada 24 horas durante 5 días. Paracetamol 1 g cada 8 horas si fiebre o dolor. Salbutamol inhalador 100 µg a demanda si disnea.",
+    "generalRecommendations": "Hidratación oral abundante, reposo relativo, abstención tabáquica y control de temperatura. Acudir a urgencias si fiebre persistente, disnea de reposo o dolor torácico.",
+    "dischargeMedications": [
+      "Levofloxacino 500 mg comprimidos, 1 comprimido cada 24 horas durante 5 días",
+      "Paracetamol 1 g comprimidos, 1 comprimido cada 8 horas si fiebre o dolor",
+      "Salbutamol 100 µg/inhalación, 1-2 inhalaciones a demanda si disnea"
+    ],
+    "allergies": [
+      {
+        "description": "Alergia a penicilina: exantema cutáneo leve",
+        "code": "ALG-SINT-001"
+      }
+    ],
+    "followUpRecommendations": "Revisión por su médico de atención primaria en 7 días. Radiografía de tórax de control en 4-6 semanas."
+  }
+}

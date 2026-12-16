@@ -1,0 +1,81 @@
+{
+  "document": {
+    "reportType": "INFORME_ALTA",
+    "reportDateTime": "2025-05-06T08:40:00+02:00",
+    "responsibleProfessionalId": "COL-SINT-1020",
+    "responsibleProfessionalName": "Dr. Hugo Ledesma Pardo",
+    "responsibleService": "Medicina Interna"
+  },
+  "issuingInstitution": {
+    "ciasCode": "CIAS-SINT-A",
+    "centerName": "Hospital Sintético A",
+    "address": {
+      "roadType": "Calle",
+      "roadName": "de la Salud",
+      "buildingNumber": "10",
+      "postalCode": "28001",
+      "municipality": "Madrid",
+      "province": "Madrid",
+      "country": "ES"
+    },
+    "phone": "+34910000001",
+    "email": "informes@hospital-sintetico-a.example"
+  },
+  "patient": {
+    "firstName": "Elena",
+    "firstSurname": "Ríos",
+    "secondSurname": "Tapia",
+    "birthDate": "1976-01-27",
+    "sexCode": "F",
+    "documentType": "DNI",
+    "documentNumber": "00000012N",
+    "autonomicId": "AUT-SINT-1020",
+    "address": {
+      "roadType": "Calle",
+      "roadName": "de la Luna",
+      "buildingNumber": "9",
+      "postalCode": "28004",
+      "municipality": "Madrid",
+      "province": "Madrid",
+      "country": "ES"
+    },
+    "phone": "+34600000014",
+    "email": "elena.rios@example.test"
+  },
+  "careProcess": {
+    "dischargeReason": "Dolor controlado y deambulación conservada.",
+    "admissionReason": "Dolor lumbar tras esfuerzo físico.",
+    "admissionType": "URGENTE",
+    "physicalExaminationSummary": "Dolor a la palpación paravertebral lumbar bilateral, Lasègue negativo bilateral. Fuerza y sensibilidad conservadas.",
+    "laboratoryResultsSummary": "Hemograma y bioquímica sin alteraciones significativas.",
+    "imagingResultsSummary": "Radiografía de columna lumbar: cambios degenerativos leves, sin fracturas.",
+    "primaryDiagnosisDescription": "Lumbalgia aguda mecánica",
+    "primaryDiagnosisCode": "M54.5",
+    "procedures": [
+      {
+        "description": "Radiografía de columna lumbar"
+      },
+      {
+        "description": "Radiografía de columna lumbar"
+      }
+    ],
+    "dischargeTreatment": "Paracetamol 1 g cada 8 horas si dolor. Ibuprofeno 400 mg cada 8 horas con comida durante 5 días.",
+    "generalRecommendations": "Reposo relativo, evitar carga de peso y calor local. Acudir a urgencias si pérdida de fuerza, alteración de esfínteres o fiebre.",
+    "dischargeMedications": [
+      "Paracetamol 1 g comprimidos, 1 comprimido cada 8 horas si dolor",
+      "Paracetamol 1 g comprimidos, 1 comprimido cada 8 horas si dolor",
+      "Ibuprofeno 400 mg comprimidos, 1 comprimido cada 8 horas con comida durante 5 días"
+    ],
+    "allergies": [
+      {
+        "description": "Alergia a penicilina: exantema cutáneo leve",
+        "code": "ALG-SINT-020"
+      },
+      {
+        "description": "Alergia a penicilina: exantema cutáneo leve",
+        "code": "ALG-SINT-020"
+      }
+    ],
+    "followUpRecommendations": "Revisión en su centro de salud en 1 semana si persiste el dolor."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "document": {
+    "reportType": "INFORME_ALTA",
+    "reportDateTime": "2025-08-19T09:30:00+02:00",
+    "responsibleProfessionalId": "COL-SINT-2024",
+    "responsibleProfessionalName": "Dra. M.ª José Peña Núñez",
+    "responsibleService": "Medicina Interna",
+  },
+  "issuingInstitution": {
+    "ciasCode": "CIAS-SINT-B",
+    "centerName": "Hospital Sintético B"
+  },
+  "patient": {
+    "firstName": "Raquel",
+    "firstSurname": "Sáez",
+    "birthDate": "1970-02-02",
+    "sexCode": "F",
+    "documentType": "DNI",
+    "documentNumber": "00000015S"
+  },
+  "careProcess": {
+    "dischargeReason": "Mejoría clínica",
+    "admissionReason": "Dolor abdominal",
+    "admissionType": "URGENTE",
+    "primaryDiagnosisDescription": "Apendicitis aguda"

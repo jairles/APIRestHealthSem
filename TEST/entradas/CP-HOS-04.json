@@ -1,0 +1,76 @@
+{
+  "document": {
+    "reportType": "INFORME_ALTA",
+    "reportDateTime": "2025-11-25T10:15:00+01:00",
+    "responsibleProfessionalId": "COL-SINT-2004",
+    "responsibleProfessionalName": "Dra. Anna Vilanova Puig",
+    "responsibleService": "Medicina Interna"
+  },
+  "issuingInstitution": {
+    "ciasCode": "CIAS-SINT-B",
+    "centerName": "Hospital Sintético B",
+    "address": {
+      "roadType": "Avinguda",
+      "roadName": "de la Ciència",
+      "buildingNumber": "25",
+      "postalCode": "08002",
+      "municipality": "Barcelona",
+      "province": "Barcelona",
+      "country": "ES"
+    },
+    "phone": "+34930000002",
+    "email": "informes@hospital-sintetico-b.example"
+  },
+  "patient": {
+    "firstName": "Núria",
+    "firstSurname": "Costa",
+    "secondSurname": "Fabra",
+    "birthDate": "1955-01-12",
+    "sexCode": "F",
+    "documentType": "DNI",
+    "documentNumber": "00000011B",
+    "autonomicId": "AUT-SINT-2004",
+    "address": {
+      "roadType": "Carrer",
+      "roadName": "del Mar",
+      "buildingNumber": "19",
+      "postalCode": "08003",
+      "municipality": "Barcelona",
+      "province": "Barcelona",
+      "country": "ES"
+    },
+    "phone": "+34600000012",
+    "email": "nuria.costa@example.test"
+  },
+  "careProcess": {
+    "dischargeReason": "Control glucèmic acceptable, tolerància oral i absència de descompensació.",
+    "admissionReason": "Descompensació de la diabetis mellitus tipus 2 amb hiperglucèmia i deshidratació lleu.",
+    "admissionType": "INGRESO",
+    "physicalExaminationSummary": "TA 132/78 mmHg, FC 84 bpm, T 36,6 °C, SatO2 97 %. Mucoses lleugerament seques. Exploració cardiopulmonar i abdominal sense troballes significatives.",
+    "laboratoryResultsSummary": "LOINC 2345-7 Glucosa en suero: 286 mg/dL; LOINC 2160-0 Creatinina en suero: 1,2 mg/dL; LOINC 2951-2 Sodio: 134 mmol/L; LOINC 2823-3 Potasio: 4,6 mmol/L; LOINC 4544-3 Hemoglobina: 12,1 g/dL; HbA1c 9,2 %. Sin rangos de referencia informados.",
+    "imagingResultsSummary": "Radiografía de tórax sin alteraciones agudas.",
+    "otherTestsSummary": "ECG en ritmo sinusal sin alteraciones.",
+    "clinicalEvolution": "Ingrés a Medicina Interna. Sèrum fisiològic, insulina pautada i educació diabetològica. Evolució favorable amb glucemies entre 140 i 180 mg/dL. Alta al quart dia.",
+    "primaryDiagnosisDescription": "Descompensación hiperglucémica de diabetes mellitus tipo 2",
+    "primaryDiagnosisCode": "E11.9",
+    "procedures": [
+      {
+        "description": "Analítica sanguínea con perfil glucémico"
+      }
+    ],
+    "dischargeTreatment": "Metformina 850 mg comprimidos, 1 comprimido cada 12 horas con las comidas. Insulina glargina 10 UI subcutánea cada 24 horas. Paracetamol 1 g si dolor.",
+    "generalRecommendations": "Dieta pobre en azúcares simples, ejercicio suave diario y control de glucemia capilar. Acudir a urgencias si glucemia > 300 mg/dL, vómitos o somnolencia.",
+    "dischargeMedications": [
+      "Metformina 850 mg comprimidos, 1 comprimido cada 12 horas con las comidas",
+      "Insulina glargina 100 UI/mL, 10 UI subcutáneas cada 24 horas",
+      "Paracetamol 1 g comprimidos, 1 comprimido cada 8 horas si dolor"
+    ],
+    "allergies": [
+      {
+        "description": "Alergia a sulfamidas: exantema",
+        "code": "ALG-SINT-017"
+      }
+    ],
+    "followUpRecommendations": "Revisió a la consulta d'Endocrinologia en 14 dies amb registre de glucemies. Analítica amb HbA1c en 3 mesos."
+  }
+}

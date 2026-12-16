@@ -1,0 +1,27 @@
+{
+  "document": {
+    "reportType": "INFORME_ALTA",
+    "reportDateTime": "2024-05-20T08:00:00+02:00",
+    "responsibleProfessionalId": "PROF-002",
+    "responsibleProfessionalName": "Dr. Luis Perez",
+    "responsibleService": "Medicina Interna"
+  },
+  "issuingInstitution": {
+    "ciasCode": "CIAS-28002",
+    "centerName": "Hospital de Ejemplo"
+  },
+  "patient": {
+    "firstName": "Carlos",
+    "firstSurname": "Sanchez",
+    "birthDate": "1970-01-02",
+    "sexCode": "M",
+    "documentType": "DNI",
+    "documentNumber": "11111111H"
+  },
+  "careProcess": {
+    "dischargeReason": "Estabilidad clinica",
+    "admissionReason": "Descompensacion",
+    "admissionType": "PROGRAMADO",
+    "primaryDiagnosisDescription": "Insuficiencia cardiaca"
+  }
+}

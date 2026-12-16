@@ -1,0 +1,78 @@
+{
+  "document": {
+    "reportType": "INFORME_ALTA",
+    "reportDateTime": "2025-02-11T14:20:00+01:00",
+    "responsibleProfessionalId": "COL-SINT-1009",
+    "responsibleProfessionalName": "Dra. Beatriz Lara Pons",
+    "responsibleService": "Neumología"
+  },
+  "issuingInstitution": {
+    "ciasCode": "CIAS-SINT-A",
+    "centerName": "Hospital Sintético A",
+    "address": {
+      "roadType": "Calle",
+      "roadName": "de la Salud",
+      "buildingNumber": "10",
+      "postalCode": "28001",
+      "municipality": "Madrid",
+      "province": "Madrid",
+      "country": "ES"
+    },
+    "phone": "+34910000001",
+    "email": "informes@hospital-sintetico-a.example"
+  },
+  "patient": {
+    "firstName": "Ignacio",
+    "firstSurname": "Bermúdez",
+    "secondSurname": "Soto",
+    "birthDate": "1961-04-22",
+    "sexCode": "M",
+    "documentType": "DNI",
+    "documentNumber": "00000009D",
+    "autonomicId": "AUT-SINT-1009",
+    "address": {
+      "roadType": "Calle",
+      "roadName": "de los Pinos",
+      "buildingNumber": "21",
+      "postalCode": "28006",
+      "municipality": "Madrid",
+      "province": "Madrid",
+      "country": "ES"
+    },
+    "phone": "+34600000009",
+    "email": "ignacio.bermudez@example.test"
+  },
+  "careProcess": {
+    "dischargeReason": "Estabilidad hemodinámica, disnea leve con esfuerzo, anticoagulación iniciada y educación completada.",
+    "admissionReason": "Disnea súbita, dolor torácico pleurítico derecho y síncope en el contexto de viaje prolongado.",
+    "admissionType": "URGENTE",
+    "physicalExaminationSummary": "TA 108/70 mmHg, FC 104 lpm, FR 24 rpm, T 36,4 °C, SatO2 93 % con FiO2 0,21. Llene yugular normal. Murmullo vesicular conservado con hipoventilación en base derecha. Sin signos de trombosis venosa profunda en miembros inferiores.",
+    "laboratoryResultsSummary": "Dímero D 4.250 ng/mL FEU; troponina I ultrasensible 12 ng/L; NT-proBNP 420 pg/mL; creatinina 0,95 mg/dL; gasometría arterial: pH 7,45, PaO2 68 mmHg, PaCO2 32 mmHg.",
+    "imagingResultsSummary": "Angio-TC pulmonar: defecto de relleno en rama lobar inferior derecha y segmentaria izquierda. Ecografía doppler de miembros inferiores: trombosis venosa profunda poplítea derecha.",
+    "otherTestsSummary": "ECG: taquicardia sinusal a 102 lpm, sobrecarga derecha leve. Ecocardiograma transtorácico: ventrículo derecho ligeramente dilatado, TAPSE 16 mm, sin trombos intracardíacos.",
+    "clinicalEvolution": "Ingreso en Neumología con diagnóstico de tromboembolismo pulmonar de riesgo intermedio-bajo. Se inició anticoagulación con enoxaparina y se realizó transición precoz a apixabán. Estabilidad hemodinámica mantenida. Alta al quinto día con anticoagulación oral.",
+    "primaryDiagnosisDescription": "Tromboembolismo pulmonar agudo",
+    "primaryDiagnosisCode": "I26.9",
+    "procedures": [
+      {
+        "description": "Angio-TC pulmonar"
+      },
+      {
+        "description": "Ecografía doppler de miembros inferiores"
+      }
+    ],
+    "dischargeTreatment": "Apixabán 5 mg comprimidos, 1 comprimido cada 12 horas durante al menos 3 meses. Paracetamol 1 g si dolor.",
+    "generalRecommendations": "Anticoagulación estricta sin olvidos; evitar deportes de contacto; acudir a urgencias si disnea, hemoptisis, sangrado activo o dolor torácico.",
+    "dischargeMedications": [
+      "Apixabán 5 mg comprimidos, 1 comprimido cada 12 horas durante al menos 3 meses",
+      "Paracetamol 1 g comprimidos, 1 comprimido cada 8 horas si dolor"
+    ],
+    "allergies": [
+      {
+        "description": "Alergia a contraste yodado: urticaria leve (premedicada con antihistamínico y corticoide para la angio-TC)",
+        "code": "ALG-SINT-009"
+      }
+    ],
+    "followUpRecommendations": "Revisión en consulta de Neumología en 3 meses para valorar duración de la anticoagulación. Analítica de control en 1 semana."
+  }
+}

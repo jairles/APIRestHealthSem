@@ -1,0 +1,71 @@
+{
+  "document": {
+    "reportType": "INFORME_ALTA",
+    "reportDateTime": "2025-04-14T17:30:00+02:00",
+    "responsibleProfessionalId": "COL-SINT-3015",
+    "responsibleProfessionalName": "Dr. Iván Pardo Luna",
+    "responsibleService": "Aparato Digestivo"
+  },
+  "issuingInstitution": {
+    "ciasCode": "CIAS-SINT-C",
+    "centerName": "Hospital Sintético C",
+    "address": {
+      "roadType": "Avenida",
+      "roadName": "del Mediterráneo",
+      "buildingNumber": "300",
+      "postalCode": "29001",
+      "municipality": "Málaga",
+      "province": "Málaga",
+      "country": "ES"
+    },
+    "phone": "+34950000003",
+    "email": "informes@hospital-sintetico-c.example"
+  },
+  "patient": {
+    "firstName": "Héctor",
+    "firstSurname": "Cabrera",
+    "secondSurname": "Muñoz",
+    "birthDate": "1973-09-08",
+    "sexCode": "M",
+    "documentType": "DNI",
+    "documentNumber": "00000008P",
+    "address": {
+      "roadType": "Calle",
+      "roadName": "del Puerto",
+      "buildingNumber": "17",
+      "postalCode": "29001",
+      "municipality": "Málaga",
+      "province": "Málaga",
+      "country": "ES"
+    },
+    "phone": "+34600000008",
+    "email": "hector.cabrera@example.test"
+  },
+  "careProcess": {
+    "dischargeReason": "Dolor resuelto y tolerancia oral completa.",
+    "admissionReason": "Dolor epigástrico de 48 horas con vómitos.",
+    "admissionType": "URGENTE",
+    "physicalExaminationSummary": "Abdomen blando y depresible, dolor a la palpación en epigastrio sin signos de irritación peritoneal. TA 118/72 mmHg, FC 84 lpm, T 36,8 °C.",
+    "primaryDiagnosisDescription": "Gastritis aguda",
+    "procedures": [
+      {
+        "description": "Endoscopia digestiva alta"
+      },
+      {
+        "description": "Analítica sanguínea urgente"
+      }
+    ],
+    "dischargeTreatment": "Omeprazol 20 mg comprimidos cada 24 horas durante 14 días. Paracetamol 1 g cada 8 horas si dolor.",
+    "generalRecommendations": "Evitar alcohol, café y antiinflamatorios. Comidas ligeras y frecuentes.",
+    "dischargeMedications": [
+      "Omeprazol 20 mg comprimidos, 1 comprimido cada 24 horas durante 14 días",
+      "Paracetamol 1 g comprimidos, 1 comprimido cada 8 horas si dolor"
+    ],
+    "allergies": [
+      {
+        "description": "Alergia a betalactámicos: urticaria"
+      }
+    ],
+    "followUpRecommendations": "Revisión por su médico de atención primaria en 2 semanas. Si reaparece el dolor o aparecen vómitos con sangre, acudir a urgencias."
+  }
+}

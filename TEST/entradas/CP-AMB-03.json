@@ -1,0 +1,70 @@
+{
+  "document": {
+    "reportType": "INFORME_ALTA",
+    "reportDateTime": "2025-09-03T19:45:00+02:00",
+    "responsibleProfessionalId": "COL-SINT-3022",
+    "responsibleProfessionalName": "Dra. Clara Ríos Pardo",
+    "responsibleService": "Medicina Intensiva"
+  },
+  "issuingInstitution": {
+    "ciasCode": "CIAS-SINT-C",
+    "centerName": "Hospital Sintético C",
+    "address": {
+      "roadType": "Avenida",
+      "roadName": "del Mediterráneo",
+      "buildingNumber": "300",
+      "postalCode": "29001",
+      "municipality": "Málaga",
+      "province": "Málaga",
+      "country": "ES"
+    },
+    "phone": "+34950000003",
+    "email": "informes@hospital-sintetico-c.example"
+  },
+  "patient": {
+    "firstName": "Julia",
+    "firstSurname": "Cano",
+    "secondSurname": "Prieto",
+    "birthDate": "1964-12-02",
+    "sexCode": "F",
+    "documentType": "DNI",
+    "documentNumber": "00000014Z",
+    "address": {
+      "roadType": "Calle",
+      "roadName": "de la Playa",
+      "buildingNumber": "7",
+      "postalCode": "29016",
+      "municipality": "Málaga",
+      "province": "Málaga",
+      "country": "ES"
+    },
+    "phone": "+34600000016",
+    "email": "julia.cano@example.test"
+  },
+  "careProcess": {
+    "dischargeReason": "Estabilidad clínica al alta.",
+    "admissionReason": "Fiebre, confusión y deterioro del estado general en paciente diabética.",
+    "admissionType": "URGENTE",
+    "physicalExaminationSummary": "TA 120/80 cmHg, FC -20 lpm, T 48 °C, SatO2 150 %, peso 70 kg.",
+    "laboratoryResultsSummary": "Creatinina 0,9 UI/L; potasio 9,5 mmol/L; pH arterial 6,1; glucemia 2.500 mg/dL; hemoglobina 13,2 mg/L; sodio 98 mmol/L.",
+    "imagingResultsSummary": "Radiografía de tórax sin alteraciones.",
+    "primaryDiagnosisDescription": "Shock séptico de origen urinario",
+    "primaryDiagnosisCode": "A41.9",
+    "procedures": [
+      {
+        "description": "Analítica sanguínea urgente"
+      }
+    ],
+    "dischargeTreatment": "Tratamiento antibiótico según antibiograma completado.",
+    "generalRecommendations": "Control por atención primaria.",
+    "dischargeMedications": [
+      "Paracetamol 1 g comprimidos, 1 comprimido cada 8 horas si fiebre"
+    ],
+    "allergies": [
+      {
+        "description": "Sin alergias conocidas"
+      }
+    ],
+    "followUpRecommendations": "Revisión en consulta de Medicina Interna en 1 semana."
+  }
+}

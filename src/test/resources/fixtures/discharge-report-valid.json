@@ -1,0 +1,81 @@
+{
+  "document": {
+    "reportType": "INFORME_ALTA",
+    "reportDateTime": "2024-06-12T10:30:00+02:00",
+    "responsibleProfessionalId": "PROF-001",
+    "responsibleProfessionalName": "Dra. Elena Martin Ruiz",
+    "responsibleService": "Cardiologia"
+  },
+  "issuingInstitution": {
+    "ciasCode": "CIAS-28001",
+    "centerName": "Hospital Universitario de Ejemplo",
+    "address": {
+      "roadType": "Calle",
+      "roadName": "Mayor",
+      "buildingNumber": "10",
+      "postalCode": "28001",
+      "municipality": "Madrid",
+      "province": "Madrid",
+      "country": "ES"
+    },
+    "phone": "+34910000000",
+    "email": "informes@hospital-ejemplo.test"
+  },
+  "patient": {
+    "firstName": "Ana",
+    "firstSurname": "Garcia",
+    "secondSurname": "Lopez",
+    "birthDate": "1985-03-15",
+    "sexCode": "F",
+    "documentType": "DNI",
+    "documentNumber": "00000000T",
+    "autonomicId": "AUT-123456",
+    "address": {
+      "roadType": "Avenida",
+      "roadName": "de la Salud",
+      "buildingNumber": "25",
+      "postalCode": "28002",
+      "municipality": "Madrid",
+      "province": "Madrid",
+      "country": "ES"
+    },
+    "phone": "+34600000000",
+    "email": "ana.garcia@example.test"
+  },
+  "careProcess": {
+    "dischargeReason": "Mejoria clinica y estabilidad hemodinamica",
+    "admissionReason": "Dolor toracico de esfuerzo",
+    "admissionType": "URGENTE",
+    "physicalExaminationSummary": "Auscultacion cardiaca ritmica, sin soplos.",
+    "laboratoryResultsSummary": "Troponinas dentro de rango.",
+    "imagingResultsSummary": "Radiografia de torax sin hallazgos.",
+    "otherTestsSummary": "ECG sin alteraciones agudas.",
+    "clinicalEvolution": "Evolucion favorable durante el ingreso.",
+    "primaryDiagnosisDescription": "Angina estable",
+    "primaryDiagnosisCode": "I20.8",
+    "procedures": [
+      {
+        "description": "Cateterismo cardiaco",
+        "code": "PROC-001"
+      },
+      {
+        "description": "Control de constantes vitales"
+      }
+    ],
+    "dischargeTreatment": "Tratamiento antiagregante y control por su medico.",
+    "generalRecommendations": "Dieta cardiosaludable y ejercicio moderado.",
+    "dischargeMedications": [
+      "Acido acetilsalicilico 100 mg",
+      "Atorvastatina 20 mg"
+    ],
+    "allergies": [
+      {
+        "description": "Penicilina"
+      },
+      {
+        "code": "ALL-002"
+      }
+    ],
+    "followUpRecommendations": "Revision en consulta de cardiologia en 4 semanas."
+  }
+}

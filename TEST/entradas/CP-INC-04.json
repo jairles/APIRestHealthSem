@@ -1,0 +1,58 @@
+{
+  "document": {
+    "reportType": "INFORME_ALTA",
+    "reportDateTime": "2025-07-22T13:10:00+02:00",
+    "responsibleProfessionalId": "COL-SINT-3014",
+    "responsibleProfessionalName": "Dra. Clara Ríos Pardo",
+    "responsibleService": "Medicina Interna"
+  },
+  "issuingInstitution": {
+    "ciasCode": "CIAS-SINT-C",
+    "centerName": "Hospital Sintético C",
+    "address": {
+      "roadType": "Avenida",
+      "roadName": "del Mediterráneo",
+      "buildingNumber": "300",
+      "postalCode": "29001",
+      "municipality": "Málaga",
+      "province": "Málaga",
+      "country": "ES"
+    },
+    "phone": "+34950000003",
+    "email": "informes@hospital-sintetico-c.example"
+  },
+  "patient": {
+    "firstName": "Rosa",
+    "firstSurname": "Mendoza",
+    "secondSurname": "Arias",
+    "birthDate": "1962-06-14",
+    "sexCode": "F",
+    "documentType": "DNI",
+    "documentNumber": "00000007F",
+    "autonomicId": "AUT-SINT-3014",
+    "address": {
+      "roadType": "Calle",
+      "roadName": "de la Alameda",
+      "buildingNumber": "22",
+      "postalCode": "29012",
+      "municipality": "Málaga",
+      "province": "Málaga",
+      "country": "ES"
+    },
+    "phone": "+34600000007",
+    "email": "rosa.mendoza@example.test"
+  },
+  "careProcess": {
+    "dischargeReason": "Mejoría del estado general y tolerancia oral.",
+    "admissionReason": "Astenia, anorexia y pérdida de peso de 3 semanas.",
+    "admissionType": "INGRESO",
+    "laboratoryResultsSummary": "Glucemia elevada; hemoglobina baja; función renal conservada; perfil hepático sin alteraciones relevantes; reactantes de fase aguda aumentados.",
+    "primaryDiagnosisDescription": "Anemia ferropénica en estudio",
+    "primaryDiagnosisCode": "D50.9",
+    "dischargeTreatment": "Hierro oral 80 mg cada 24 horas.",
+    "dischargeMedications": [
+      "Hierro oral 80 mg comprimidos, 1 comprimido cada 24 horas"
+    ],
+    "followUpRecommendations": "Revisión en consulta con resultados del estudio digestivo en 2 semanas."
+  }
+}
